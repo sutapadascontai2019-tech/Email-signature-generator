@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Email Signature Generator</title>
+
+<link rel="stylesheet" href="styleemail.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="form-box">
+
+<h2>Email Signature Generator</h2>
+<label for="name">Full Name  <span class="required">*</span></label>
+<input type="text" id="name" placeholder="Full Name" required>
+<small class="error" id="nameError"> </small>
+<label for="designation">Designation  <span class="required">*</span></label>
+<input type="text" id="designation" placeholder="Designation"  required>
+<small class="error" id="designationError"></small>
+<label for="company">Company Name  <span class="required">*</span></label>
+<input type="text" id="company" placeholder="Company Name"  required>
+<small class="error" id="companyError"></small>
+<label for="email">Email  <span class="required">*</span></label>
+<input type="email" id="email" placeholder="Email"  required>
+<small class="error" id="emailError"></small>
+<label for="phone">Phone No.  <span class="required">*</span></label>
+<input type="text" id="phone" placeholder="Phone"  required>
+<small class="error" id="phoneError"></small>
+<label for="website">Website Name  <span class="required">*</span></label>
+<input type="text" id="website" placeholder="Website"  required>
+<small class="error" id="websiteError"></small>
+<label for="address">Address  <span class="required">*</span></label>
+<textarea id="address" rows="6" cols="50" placeholder="Address"></textarea>
+<small class="error" id="addressError"></small>
+<label>Select Profile Image <span class="required">*</span></label>
+
+<input type="file" id="profileImage" accept="image/*">
+<small class="error" id="imageError"></small>
+<button  type="button" onclick="generateSignature()">
+Generate Signature
+</button>
+
+<button  type="button" id="copyBtn" onclick="copySignature()">
+    Copy Signature
+</button>
+
+</div>
+
+<div class="preview-box" id="previewBox">
+<div id="preview">
+<h2>Preview</h2>
+
+<div id="signature">
+
+<img id="previewImage"
+src="https://via.placeholder.com/120">
+
+<div class="details">
+
+<h3 id="pname">Your Name</h3>
+
+<h4 id="pdesignation">Designation</h4>
+
+<p id="pcompany">Company</p>
+
+<hr>
+<div class="contact-info">
+<p>
+            
+
+<i class="fa-solid fa-envelope"></i>
+
+<span id="pemail">email@example.com</span>
+</p>
+
+<p>
+    
+<i class="fa-solid fa-phone"></i>
+
+<span id="pphone">123456789</span>
+</p>
+
+<p>
+            
+
+<i class="fa-solid fa-globe"></i>
+
+<span id="pwebsite">www.website.com</span>
+</p>
+
+<p>
+      
+<i class="fa-solid fa-location-dot"></i>
+
+<span id="paddress">Address</span>
+</p>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<script src="scriptemail.js"></script>
+
+</body>
+</html>
